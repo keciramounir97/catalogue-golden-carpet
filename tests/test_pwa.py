@@ -36,11 +36,20 @@ try:
   for width in [320,390,768,1440]:
    page.set_viewport_size({'width':width,'height':844})
    page.evaluate('window.scrollTo(0,document.body.scrollHeight)')
+   page.locator('.contact-menu-toggle').click()
+   assert page.locator('.contact-menu-toggle').get_attribute('aria-expanded')=='true'
+   assert page.locator('.contact-topbar').bounding_box()['y']==0
    dock=page.locator('.contact-dock').bounding_box();badge=page.locator('#hosting-badge-test').bounding_box()
    assert dock['y']+dock['height']+12<=badge['y'],(width,dock,badge)
    for link in page.locator('.contact-dock a').all():
     assert link.is_visible()
     assert link.evaluate('(a)=>{const r=a.getBoundingClientRect();return a.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))}')
+   page.keyboard.press('Escape')
+   assert page.locator('.contact-dock').is_hidden()
+   assert page.locator('.contact-menu-toggle').get_attribute('aria-expanded')=='false'
+  page.locator('.contact-menu-toggle').click()
+  page.locator('#catalogue-search').click()
+  assert page.locator('.contact-dock').is_hidden()
   page.locator('#hosting-badge-test').evaluate('(e)=>e.remove()')
   for link in page.locator('a[href^="tel:"]').all():assert link.get_attribute('href')==info['phone_url']
   for link in page.locator('a[href*="facebook.com"]').all():assert link.get_attribute('href')==info['facebook_url']

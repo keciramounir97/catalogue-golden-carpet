@@ -303,13 +303,19 @@ h1{font-weight:600;letter-spacing:-1.5px}
 @media(max-width:1100px){.site-header{display:grid;grid-template-columns:1fr auto}.brand-actions{grid-column:1;grid-row:1}.site-header>.theme-toggle{grid-column:2;grid-row:1}.site-header>nav{grid-column:1/-1;grid-row:2;width:100%;gap:24px}.site-header>.header-link{display:none}}
 @media(max-width:600px){.site-header{padding:12px 4%;gap:10px}.brand-actions{gap:8px;min-width:0}.logo{width:125px;height:44px}.install-app{padding:9px 10px;font-size:11px;max-width:145px}.theme-toggle{padding:10px;font-size:11px;gap:5px}.theme-toggle span{max-width:48px;line-height:1.6}.theme-toggle svg{width:18px}[data-brand="excellence"] .logo{width:94px;height:78px;padding:3px}.site-header>nav{gap:24px}.site-header>nav a{padding:6px 0;min-height:44px}.offline-status{font-size:10px;padding-inline:4%}}
 @media(max-width:360px){.brand-actions{gap:5px}.logo{width:105px}.install-app{max-width:120px;padding:8px;font-size:10px}.theme-toggle{padding:8px}.site-header{column-gap:5px}}
-</style><style>@media(max-width:600px){.site-header>.theme-toggle{width:44px;height:44px;padding:10px}.site-header>.theme-toggle span{display:none}}</style><style id="dock-clearance">
-/* Keep the contact dock above the hosting badge and device safe area. */
-:root{--dock-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
-body{padding-bottom:calc(152px + env(safe-area-inset-bottom,0px))}
-.contact-dock{bottom:var(--dock-bottom)}
-.contact-section{margin-bottom:0}
-@media(display-mode:standalone){:root{--dock-bottom:calc(12px + env(safe-area-inset-bottom,0px))}body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}}
+</style><style>@media(max-width:600px){.site-header>.theme-toggle{width:44px;height:44px;padding:10px}.site-header>.theme-toggle span{display:none}}</style><style id="contact-menu-styles">
+body{padding-top:calc(60px + env(safe-area-inset-top,0px));padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+html{scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+.contact-topbar{position:fixed;inset:0 0 auto;z-index:20;background:var(--surface);color:var(--white);border-bottom:1px solid var(--line);padding:env(safe-area-inset-top,0px) max(4%,env(safe-area-inset-right,0px)) 0;box-shadow:0 3px 16px #0002}
+.contact-topbar-row{height:60px;max-width:1296px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.contact-topbar-title{font-size:13px;font-weight:700}
+.contact-menu-toggle{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;background:var(--raised);color:var(--white)}
+.contact-menu-toggle svg{width:24px;height:24px;stroke:currentColor;stroke-width:2;fill:none}
+.contact-menu-toggle[aria-expanded=true] .hamburger-lines{display:none}.contact-menu-toggle[aria-expanded=false] .hamburger-close{display:none}
+.contact-topbar .contact-dock{position:static;inset:auto;transform:none;width:100%;max-width:580px;margin:0 auto 12px;display:flex;justify-content:center;gap:8px;padding:6px;border-radius:16px;box-shadow:none;backdrop-filter:none}
+.contact-topbar .contact-dock a{flex:1;min-width:0;min-height:44px;padding:10px 14px;border-radius:12px;font-size:13px}
+@media(max-width:380px){.contact-topbar .contact-dock{gap:4px}.contact-topbar .contact-dock a{padding:9px 6px;font-size:12px;gap:6px}}
+@media(display-mode:standalone){body{padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}}
 </style></head>
 <body>
   <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -319,7 +325,7 @@ body{padding-bottom:calc(152px + env(safe-area-inset-bottom,0px))}
     <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
   </defs></svg>
   <a class="skip" href="#collection">انتقل إلى الكتالوج</a>
-  <header class="site-header">
+  <aside class="contact-topbar" aria-label="التواصل السريع"><div class="contact-topbar-row"><span class="contact-topbar-title">تواصل معنا</span><button type="button" class="contact-menu-toggle" aria-controls="contact-menu" aria-expanded="false" aria-label="فتح قائمة التواصل"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="hamburger-lines" d="M4 6h16M4 12h16M4 18h16"/><path class="hamburger-close" d="m6 6 12 12M18 6 6 18"/></svg></button></div><nav class="contact-dock" id="contact-menu" hidden aria-label="التواصل السريع"><a href="tel:+213776844501"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg>اتصال</a><a class="dock-whatsapp" href="https://wa.me/213776844501" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-chat"/></svg>واتساب</a><a href="https://web.facebook.com/profile.php?id=61584794547087" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-facebook"/></svg>فيسبوك</a></nav></aside><header class="site-header">
     <div class="brand-actions"><a class="logo" href="#home" aria-label="Golden Carpet — الرئيسية"><img src="assets/bf4f599404a1fce7.png" alt="Golden Carpet" width="1540" height="1540"></a><button class="install-app" type="button"><svg viewBox="0 0 24 28" aria-hidden="true"><rect x="5" y="2" width="14" height="24" rx="3"/><path d="M10 5h4m-4 18h4M12 9v9m-3-3 3 3 3-3"/></svg><span>ثبّته كتطبيق</span></button></div>
     <nav aria-label="القائمة الرئيسية">
       <a href="#collection">المجموعة</a>
@@ -378,7 +384,7 @@ body{padding-bottom:calc(152px + env(safe-area-inset-bottom,0px))}
       </div>
     </section>
   </main>
-  <nav class="contact-dock" aria-label="التواصل السريع"><a href="tel:+213776844501"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg>اتصال</a><a class="dock-whatsapp" href="https://wa.me/213776844501" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-chat"/></svg>واتساب</a><a href="https://web.facebook.com/profile.php?id=61584794547087" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-facebook"/></svg>فيسبوك</a></nav>
+  
   
   <dialog id="viewer" aria-labelledby="photo-title" aria-describedby="photo-description">
     <div class="viewer-toolbar"><span>تفاصيل الموديل</span><button class="close" type="button" aria-label="إغلاق التفاصيل" autofocus>×</button></div>
@@ -587,6 +593,15 @@ document.querySelectorAll('[data-hero]').forEach(button => button.addEventListen
   showStatus();
   navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{ready=true;showStatus();}).catch(()=>{status.textContent='تعذر حفظ النسخة دون إنترنت. أعد تحميل الصفحة عند توفر اتصال.';});
  }else status.textContent='للتثبيت والحفظ دون إنترنت، افتح رابط الموقع في المتصفح.';
+})();
+</script><script>
+(()=>{
+ const bar=document.querySelector('.contact-topbar'),button=bar.querySelector('.contact-menu-toggle'),menu=bar.querySelector('.contact-dock');
+ function setOpen(open){button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'إغلاق قائمة التواصل':'فتح قائمة التواصل');menu.hidden=!open;}
+ button.addEventListener('click',()=>setOpen(button.getAttribute('aria-expanded')!=='true'));
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!menu.hidden){setOpen(false);button.focus();}});
+ document.addEventListener('click',event=>{if(!bar.contains(event.target))setOpen(false);});
+ menu.addEventListener('click',event=>{if(event.target.closest('a')){setOpen(false);button.focus();}});
 })();
 </script></body>
 </html>
