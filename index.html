@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-brand="golden" data-theme="dark">
+<head>
+  <meta charset="UTF-8"><script>(()=>{let theme;try{theme=localStorage.getItem(document.documentElement.dataset.brand+'-theme')}catch{} document.documentElement.dataset.theme=['light','dark'].includes(theme)?theme:'dark';})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080908">
+  <meta name="description" content="كتالوج جولدن كاربت لزربية المساجد. اكتشف الألوان والزخارف، مع ثلاثة خيارات من الخامات لكل موديل.">
+  <title>Golden Carpet | كتالوج زربية المساجد</title>
+  <link rel="icon" href="data:,">
+  <style>@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/7ecb9b6a465072bc.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/361766f154ae7cab.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/ed4acaa1f0bc9976.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/cad8564334938a58.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(assets/accb750bc74f1b44.ttf) format('truetype');
+}
+</style>
+  <style>:root {
+  --black: #080908;
+  --surface: #121410;
+  --raised: #191c16;
+  --gold: #d3b367;
+  --white: #f4f1e9;
+  --muted: #b0b2a7;
+  --line: #31352b;
+  color-scheme: dark;
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 30px; }
+body { margin: 0; background: var(--black); color: var(--white); line-height: 1.8; }
+body:has(dialog[open]) { overflow: hidden; }
+button, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button { font: inherit; color: inherit; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
+button:hover, a:hover { color: var(--gold); }
+img { display: block; max-width: 100%; }
+h1, h2, h3, p, figure { margin: 0; }
+.skip { position: fixed; top: -100px; right: 20px; background: var(--gold); color: #000; padding: 12px; z-index: 10; }
+.skip:focus { top: 10px; }
+.site-header { max-width: 1440px; margin: auto; padding: 20px 5%; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--line); }
+.logo { display: block; width: 190px; height: 58px; overflow: hidden; position: relative; direction: ltr; flex-shrink: 0; background: #000; border-radius: 4px; }
+.logo img { position: absolute; width: 244px; height: 244px; max-width: none; left: -24px; top: -96px; }
+nav { display: flex; align-items: center; gap: 32px; font-size: 13px; }
+nav a { padding: 10px 0; }
+.header-link { font-size: 12px; color: var(--gold); display: flex; align-items: center; gap: 28px; }
+.header-link span { font-size: 22px; }
+.hero { max-width: 1440px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: center; padding: 54px 5% 70px; }
+.intro { font-size: 13px; color: var(--gold); display: inline-flex; align-items: center; gap: 10px; }
+.intro > span { font-size: 23px; }
+h1 { font-size: clamp(42px, 4.7vw, 68px); font-weight: 400; line-height: 1.55; margin: 20px 0; }
+.hero-copy > p { max-width: 405px; color: var(--muted); font-size: 16px; line-height: 2; }
+.explore { display: inline-flex; align-items: center; justify-content: space-between; gap: 46px; margin-top: 30px; padding: 13px 22px; background: var(--gold); color: #10120e; font-size: 14px; border-radius: 4px; min-height: 48px; }
+.explore:hover { background: #e3c681; color: #000; }
+.hero-note { display: flex; align-items: center; gap: 14px; margin-top: 32px; font-size: 13px; }
+.hero-note small { display: block; color: var(--muted); font-size: 11px; margin-top: 3px; }
+.material-icon { font-size: 35px; color: var(--gold); }
+.hero-photo { height: 550px; position: relative; overflow: hidden; border-radius: 200px 200px 8px 8px; background: var(--surface); }
+.hero-photo > img { width: 100%; height: 100%; object-fit: cover; }
+.hero-photo::after { content: ''; position: absolute; inset: 60% 0 0; background: linear-gradient(transparent, #000d); pointer-events: none; }
+.hero-photo figcaption { position: absolute; bottom: 26px; right: 26px; z-index: 1; }
+.hero-photo figcaption span { display: block; color: #ddd9ce; font-size: 11px; }
+.hero-photo figcaption strong { display: block; font-size: 15px; font-weight: 400; margin-top: 5px; }
+.photo-link { position: absolute; z-index: 1; bottom: 26px; left: 26px; width: 44px; height: 44px; border: 1px solid #ffffff70; border-radius: 50%; display: grid; place-items: center; font-size: 22px; }
+.collection { max-width: 1440px; margin: auto; padding: 62px 5% 70px; background: var(--surface); border-block: 1px solid var(--line); }
+.section-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+h2 { font-size: clamp(24px, 2.6vw, 36px); font-weight: 400; line-height: 1.65; }
+.section-heading p { color: var(--muted); font-size: 13px; margin-top: 10px; }
+#count { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; padding: 28px 0 34px; }
+.filters button { display: flex; align-items: center; justify-content: center; gap: 9px; border: 1px solid #43483a; border-radius: 24px; background: transparent; min-height: 44px; padding: 9px 21px; font-size: 12px; }
+.filters button[aria-pressed=true] { background: var(--gold); border-color: var(--gold); color: #10120e; }
+.swatch { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+.red { background: #bf6274; }.green { background: #6fa98b; }.teal { background: #5cbdc3; }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 22px; }
+.card { width: 100%; padding: 0; text-align: start; border: 1px solid var(--line); border-radius: 8px; background: var(--black); overflow: hidden; }
+.card:hover { color: var(--white); border-color: #81724c; }
+.card-image { display: block; position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--raised); }
+.card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+@media (hover: hover) { .card:hover img { transform: scale(1.035); } }
+.view-label { position: absolute; bottom: 12px; left: 12px; width: 34px; height: 34px; background: #080908d9; border: 1px solid #ffffff50; display: grid; place-items: center; font-size: 20px; border-radius: 50%; }
+.card-content { display: block; padding: 18px; }
+.card-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.card-title { font-size: 15px; }
+.reference { color: var(--muted); font-size: 10px; white-space: nowrap; }
+.card-description { display: block; color: var(--muted); font-size: 12px; margin-top: 7px; line-height: 1.8; }
+.card-footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); padding-top: 13px; margin-top: 17px; gap: 8px; font-size: 11px; }
+.material-badge { color: var(--gold); }.card-action { color: var(--muted); }
+.materials-section { max-width: 1440px; margin: auto; padding: 75px 5%; }
+.materials-section .intro { margin-bottom: 10px; }
+.material-overview { margin-top: 32px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.material-overview article { padding: 26px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+.material-number { font-size: 12px; color: var(--gold); font-family: Arial, sans-serif; }
+.material-overview h3 { margin-top: 14px; font-size: 18px; font-weight: 400; }
+.material-overview p { margin-top: 8px; color: var(--muted); font-size: 12px; }
+.about { max-width: 1296px; margin: 0 auto 65px; padding: 42px 4%; border-block: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 8%; }
+.about h2 { margin-top: 10px; }.about p { color: var(--muted); font-size: 14px; margin-bottom: 16px; line-height: 2; }.about small { color: var(--muted); font-size: 11px; }
+footer { max-width: 1440px; margin: auto; padding: 24px 5% 36px; display: flex; justify-content: space-between; gap: 20px; align-items: center; color: var(--muted); font-size: 12px; }
+footer > span:first-child { font-family: Arial, sans-serif; color: var(--white); font-size: 16px; letter-spacing: 2px; }.gold { color: var(--gold); }
+dialog { padding: 0; border: 1px solid #4a4d3f; border-radius: 12px; background: var(--surface); color: var(--white); width: min(1080px, 94vw); max-height: 92dvh; overflow: auto; }
+dialog::backdrop { background: #000d; backdrop-filter: blur(7px); }
+.viewer-toolbar { display: flex; align-items: center; justify-content: space-between; padding: 10px 20px; background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 2; }
+.viewer-toolbar > span { color: var(--muted); font-size: 12px; }
+.close { min-width: 44px; height: 44px; background: var(--raised); border: 1px solid var(--line); border-radius: 50%; font: 28px Arial, sans-serif; }
+.viewer-layout { display: grid; grid-template-columns: 1.12fr 1fr; direction: ltr; }
+.viewer-visual, .viewer-details { direction: rtl; min-width: 0; }
+.viewer-visual { background: #050605; display: flex; flex-direction: column; }
+.viewer-image { min-height: 0; height: min(58dvh, 530px); display: grid; place-items: center; flex: 1; }
+.viewer-image img { width: 100%; height: 100%; min-height: 0; max-height: 62dvh; object-fit: contain; }
+.viewer-controls { display: flex; justify-content: center; align-items: center; gap: 24px; padding: 14px; }
+.viewer-controls button { width: 44px; height: 44px; border: 1px solid #484c40; border-radius: 50%; background: var(--surface); font-size: 19px; }
+.viewer-controls span { min-width: 50px; text-align: center; font-size: 12px; color: var(--muted); }
+.viewer-details { padding: 30px; }
+.detail-meta { display: flex; justify-content: space-between; color: var(--gold); font-size: 11px; gap: 14px; margin-bottom: 12px; }
+.viewer-details h2 { font-size: 26px; }
+#photo-description { font-size: 13px; color: var(--muted); margin-top: 12px; }
+.modal-materials { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line); }
+.modal-materials h3 { font-size: 18px; font-weight: 400; }.modal-materials h3 > span { color: var(--gold); margin-left: 5px; }
+.materials-intro { color: var(--muted); font-size: 11px; margin-top: 5px; }
+.material-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 9px; }
+.material-list li { display: flex; align-items: center; gap: 12px; border: 1px solid #3c4233; background: var(--raised); border-radius: 5px; padding: 14px 12px; font-size: 13px; }
+.available { margin-inline-start: auto; color: #c2cea9; font-size: 10px; }
+.color-note { color: var(--muted); font-size: 10px; margin-top: 20px; }
+@media (max-width: 1000px) {
+  .header-link { display: none; }.hero { gap: 5%; }.hero-photo { height: 490px; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }.viewer-details { padding: 22px; }
+}
+@media (max-width: 700px) {
+  .site-header { padding: 14px 5%; gap: 12px; flex-wrap: wrap; }.logo { width: 150px; height: 46px; }.logo img { width: 193px; height: 193px; left: -19px; top: -76px; }
+  nav { gap: 20px; font-size: 11px; }.hero { grid-template-columns: 1fr; padding: 30px 5% 38px; gap: 28px; }.hero-copy { max-width: 560px; }.intro { font-size: 11px; }
+  h1 { font-size: 43px; margin: 12px 0; line-height: 1.5; }.hero-copy > p { font-size: 14px; max-width: 420px; }.explore { margin-top: 22px; }.hero-note { margin-top: 21px; font-size: 12px; }.hero-note small { font-size: 10px; }
+  .hero-photo { height: 390px; border-radius: 130px 130px 6px 6px; }.hero-photo figcaption { bottom: 20px; right: 20px; }.photo-link { bottom: 20px; left: 20px; }
+  .collection { padding: 36px 5% 40px; }.section-heading { align-items: start; gap: 10px; }.section-heading h2 { font-size: 24px; }.section-heading p { font-size: 12px; }#count { font-size: 10px; margin-top: 7px; }
+  .filters { padding: 23px 0; gap: 8px; }.filters button { padding: 9px 13px; font-size: 11px; }.gallery { gap: 20px 14px; }
+  .card-content { padding: 14px; }.card-title { font-size: 14px; }.card-meta { flex-wrap: wrap; }.card-description { font-size: 11px; }.card-footer { font-size: 10px; }
+  .materials-section { padding: 40px 5%; }.material-overview { gap: 10px; margin-top: 25px; }.material-overview article { padding: 17px 13px; }.material-overview h3 { font-size: 14px; }.material-overview p { font-size: 11px; }
+  .about { margin: 0 5% 25px; padding: 30px 0; gap: 22px; grid-template-columns: 1fr; }.about h2 br { display: none; }.about p { font-size: 13px; }
+  footer { flex-wrap: wrap; font-size: 11px; }footer > span:first-child { font-size: 14px; }
+  dialog { width: calc(100% - 20px); max-height: calc(100dvh - 20px); border-radius: 10px; }.viewer-layout { grid-template-columns: 1fr; }.viewer-toolbar { padding: 7px 14px; }
+  .viewer-image { height: 30dvh; flex: none; }.viewer-image img { height: 30dvh; max-height: none; }.viewer-controls { padding: 8px; gap: 30px; }.viewer-controls button { width: 44px; height: 44px; }
+  .viewer-details { padding: 18px; }.viewer-details h2 { font-size: 22px; }.detail-meta { margin-bottom: 6px; }#photo-description { margin-top: 6px; font-size: 12px; }.modal-materials { margin-top: 16px; padding-top: 15px; }.material-list { margin-top: 12px; gap: 7px; }.material-list li { padding: 12px; }.color-note { margin-top: 14px; }
+}
+@media (max-width: 480px) {
+  .site-header { justify-content: center; gap: 4px 18px; }nav { justify-content: center; gap: 24px; }nav a { min-height: 44px; display: inline-flex; align-items: center; }
+  .hero-photo { height: 340px; }.hero-copy > p { font-size: 13px; }.hero h1 { font-size: 40px; }
+  .gallery { grid-template-columns: 1fr; }.card-image { aspect-ratio: 4 / 3; }.card-meta { flex-wrap: nowrap; }.card-title { font-size: 16px; }.card-content { padding: 17px; }.card-description { font-size: 12px; }.card-footer { font-size: 11px; }
+  .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }.filters button { padding-inline: 8px; }.section-heading { flex-wrap: wrap; }.section-heading h2 { font-size: 23px; }
+  .material-overview { grid-template-columns: 1fr; }.material-overview article { display: grid; grid-template-columns: 28px 1fr; gap: 2px 10px; padding: 18px; }.material-overview .material-number { grid-row: span 2; padding-top: 3px; }.material-overview h3 { margin: 0; font-size: 16px; }.material-overview p { margin-top: 3px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }* { transition: none !important; } }
+/* Color and interaction layer */
+:root { --black:#071613; --surface:#0c2520; --raised:#12352c; --gold:#efc568; --white:#fff8e9; --muted:#c1d1c8; --line:#284a3c; }
+body { padding-bottom:100px; }
+.icon-definitions { position:absolute;width:0;height:0;overflow:hidden; }
+.icon { width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0; }
+.sr-only { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0; }
+[hidden] { display:none!important; }
+.site-header { background:#071613; }
+nav { font-weight:600;font-size:14px; }
+.header-link { padding:10px 16px;border:1px solid #43664e;border-radius:30px;gap:10px; }
+.header-link span { font-size:15px; }
+.hero { position:relative; padding-bottom:90px; }
+.hero-copy { animation:hero-enter .7s ease-out both; }
+h1 { font-weight:700;line-height:1.55;font-size:clamp(42px,4.7vw,68px); }
+h2 { font-weight:700; }.intro { font-weight:600; }
+.hero-copy>p { font-size:17px; }
+.hero-photo { border:1px solid #d6ac4b66;box-shadow:0 20px 70px #0003; }
+.hero-photo figcaption strong { font-weight:600;font-size:17px; }
+.explore { font-weight:700;border-radius:30px;padding:13px 28px;transition:transform .2s,background .2s; }
+.explore:hover { transform:translateY(-3px); }
+.hero-palette { position:absolute;left:5%;bottom:24px;display:flex;align-items:center;gap:8px; }
+.hero-palette>span { font-size:12px;margin-inline-end:10px;color:var(--muted); }
+.hero-palette button { display:grid;place-items:center;width:44px;height:44px;background:transparent;border:1px solid transparent;border-radius:50%;transition:border-color .2s,transform .2s; }
+.hero-palette button[aria-pressed=true] { border-color:var(--gold); }
+.hero-palette button:hover { transform:scale(1.1); }.hero-palette .swatch { width:25px;height:25px; }
+.red { background:#d95774; }.green { background:#43d190; }.teal { background:#38cdd4; }.grey { background:#b2bdc6; }
+.collection { background:#f1f4eb;color:#153c31;--muted:#536b5f;--line:#d3dfd2;--gold:#785715;--white:#123c30;--black:#fffef8;--raised:#e5eee1; }
+.collection .section-heading h2 { max-width:650px; }
+.section-heading p { font-size:15px; }
+.search-box { display:flex;align-items:center;gap:12px;width:min(100%,480px);background:#fffef8;border:1px solid #c4d4c4;border-radius:12px;padding:0 16px;margin-top:26px;color:#456a56; }
+.search-box:focus-within { outline:2px solid #287555;outline-offset:2px; }
+.search-box input { min-width:0;width:100%;height:52px;border:0;outline:0;color:#183b2b;background:transparent;font:inherit;font-size:14px;color-scheme:light; }
+.search-box input::placeholder { color:#647b6a;opacity:1; }
+.filters { padding:20px 0 30px; }.filters button { border-color:#bed2c2;font-size:13px;transition:background .2s,color .2s,transform .2s; }
+.filters button[aria-pressed=true] { background:#156c4d;border-color:#156c4d;color:#fff; }
+.filters button:hover { background:#d4e9da;color:#144c34; }.filters button[aria-pressed=true]:hover { background:#14573f;color:#fff; }
+.card { border-color:#d8e2d3;border-radius:14px;box-shadow:0 5px 18px #183c2a06;transition:transform .22s,box-shadow .22s,border-color .22s; }
+.card[data-color=red] { --card-accent:#aa3153; }.card[data-color=green] { --card-accent:#14704c; }.card[data-color=teal] { --card-accent:#087c85; }.card[data-color=grey] { --card-accent:#57636b; }
+.card:hover { color:#173b2b;border-color:var(--card-accent);box-shadow:0 12px 30px #183c2a15; }
+@media(hover:hover) { .card:hover { transform:translateY(-5px); } }
+.card-title { font-size:17px;font-weight:700; }.card-description { font-size:13px; }.card-footer { font-size:12px; }.material-badge { color:var(--card-accent);font-weight:700; }
+.view-label { background:#fffef5eb;color:#145439;border:0; }.card-action { color:#536b5f; }
+#empty-state { text-align:center;padding:60px 20px; }#empty-state p { color:#536b5f;margin:12px 0 20px; }#reset-search { padding:12px 22px;border:0;border-radius:25px;background:#156c4d;color:white; }
+.material-overview article { border-top:3px solid var(--gold); }.material-overview article:nth-child(2) { border-top-color:#46d0ad; }.material-overview article:nth-child(3) { border-top-color:#d3749c; }
+.material-overview h3 { font-weight:700; }.material-overview p { font-size:13px; }
+.contact-section { max-width:1296px;margin:0 auto 50px;padding:45px 4%;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:#103e30;border:1px solid #35654e;border-radius:20px; }
+.contact-section h2 { margin:12px 0; }.contact-section p { font-size:14px;color:var(--muted); }
+.contact-links { display:grid;gap:12px; }.contact-card { display:flex;gap:16px;align-items:center;padding:18px;border-radius:12px;background:#154b39;border:1px solid #387052;transition:transform .2s,background .2s; }
+.contact-card>span:last-child { margin-inline-start:auto; }.contact-card>span { font-size:15px;font-weight:600; }.contact-card strong { display:block;font-size:12px;font-weight:400;color:#d2e4d7;margin-top:4px; }
+.contact-card.whatsapp { background:#126645;border-color:#39ad77; }.contact-card.facebook { background:#173f65;border-color:#37698f; }.contact-card:hover { transform:translateX(-4px);color:white;background:#206b50; }
+.contact-dock { position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:6px;padding:7px;border:1px solid #51725a;border-radius:40px;background:#0b211cef;box-shadow:0 8px 35px #0005;backdrop-filter:blur(16px); }
+.contact-dock a { display:flex;align-items:center;justify-content:center;gap:9px;padding:11px 21px;border-radius:28px;min-height:48px;font-size:13px;white-space:nowrap;transition:background .2s; }.contact-dock a:hover { color:white;background:#22553d; }.contact-dock .dock-whatsapp { background:#239b65;color:white; }
+.original-link { text-align:center;font-size:12px;color:var(--gold);padding:8px; }.model-whatsapp { display:flex;align-items:center;justify-content:center;gap:10px;border-radius:8px;background:#228452;color:#fff;padding:13px 16px;margin-top:22px;font-size:14px;font-weight:700; }.model-whatsapp:hover { background:#2b9c65;color:white; }
+.viewer-toolbar { border-radius:12px 12px 0 0; }.viewer-details h2 { font-weight:700; }.material-list li { font-size:14px; }.available { font-size:12px; }
+dialog[open] { animation:dialog-enter .25s ease-out; }.viewer-image { touch-action:pan-y pinch-zoom; }
+@keyframes hero-enter { from {opacity:0;transform:translateY(16px)} to {opacity:1;transform:translateY(0)} }
+@keyframes dialog-enter { from {opacity:0;transform:scale(.97)} to {opacity:1;transform:scale(1)} }
+@media(max-width:1000px) { .contact-section { margin-inline:5%;gap:26px; }.hero-copy>p { font-size:15px; } }
+@media(max-width:700px) {
+  .site-header { justify-content:space-between; }.site-header nav { font-size:12px;gap:16px; }.hero { padding-bottom:85px; }.hero-copy>p { font-size:15px; }.hero-palette { bottom:22px; }.hero-photo { height:370px; }
+  .section-heading p { font-size:13px; }.card-title { font-size:16px; }.filters button { font-size:12px; }.contact-section { grid-template-columns:1fr;padding:28px 20px;gap:24px; }.contact-section h2 { font-size:26px; }
+  .contact-dock { bottom:max(10px,env(safe-area-inset-bottom));width:calc(100% - 24px);max-width:420px;justify-content:space-between;padding:6px; }.contact-dock a { flex:1;gap:7px;padding:10px 8px;font-size:12px; }.contact-dock .icon { width:20px;height:20px; }
+  .viewer-details h2 { font-size:22px; }.viewer-image,.viewer-image img { height:27dvh; }.viewer-controls { padding:5px; }.original-link { padding:4px;font-size:11px; }
+}
+@media(max-width:480px) { .site-header { justify-content:center;gap:4px 18px; }.site-header nav { width:100%;justify-content:center;gap:32px; }.hero h1 { font-size:42px; }.hero-photo { height:330px; }.filters { grid-template-columns:repeat(2,minmax(0,1fr)); }.filters button:last-child { grid-column:span 2; }.card-title { font-size:17px; }.search-box input { font-size:13px; }.material-overview h3 { font-size:17px; } }
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important;transition:none!important;scroll-behavior:auto!important; } }
+
+/* Refined emerald showroom */
+:root{--black:#091713;--surface:#10231d;--raised:#19362b;--gold:#dfbd76;--white:#f6f1e5;--muted:#b7c4b9;--line:#30463a}
+.logo{background:transparent}
+.site-header{padding-block:24px}
+.hero{padding-block:64px 80px;gap:7%}
+h1{font-weight:600;letter-spacing:-1.5px}
+.hero-photo{border-radius:240px 240px 6px 6px;outline:1px solid #dfbd7650;outline-offset:10px}
+.collection{border-radius:24px;max-width:1320px}
+.card{border-radius:12px;background:#0c1c17;box-shadow:0 8px 24px #0002}
+.card-content{padding:22px}
+.card-prices{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;border-block:1px solid var(--line);padding:14px 0;margin-top:18px}
+.card-prices>span{font-size:11px;color:var(--muted);text-align:center}
+.card-prices b{display:block;font-size:14px;color:var(--gold);white-space:nowrap}
+.tier-price{display:block;color:var(--gold);font-size:32px;margin-top:22px;text-align:right}.tier-price small{font-size:14px}
+.material-overview article{border-top:2px solid var(--gold);background:var(--surface)}
+.material-list .available{color:var(--gold);white-space:nowrap;font-size:14px}
+@media(max-width:640px){.hero{padding-block:32px 44px}.collection{border-radius:0}.card-content{padding:16px}.card-prices b{font-size:13px}.hero-photo{outline-offset:5px}}
+</style>
+  
+<style>.logo{width:210px;height:64px;background:transparent}.logo img{position:static;width:100%;height:100%;object-fit:contain;max-width:100%}</style><style id="brand-theme">
+:root[data-theme="dark"]{--black:#091713;--surface:#10231d;--raised:#19362b;--gold:#dfbd76;--white:#f6f1e5;--muted:#bdccc2;--line:#41584b;--on-accent:#091713}
+:root[data-brand="excellence"][data-theme="dark"]{--black:#0b302e;--surface:#103b38;--raised:#184844;--gold:#f3d8c1;--white:#fff4e9;--muted:#c8d7d0;--line:#4b6c64;--on-accent:#0b302e}
+:root[data-theme="light"]{--black:#faf7ef;--surface:#fffdf7;--raised:#eee9dd;--gold:#795817;--white:#18352b;--muted:#4c6559;--line:#c5cec1;--on-accent:#fffdf7;color-scheme:light}
+:root[data-brand="excellence"][data-theme="light"]{--black:#faf0e5;--surface:#fffaf4;--raised:#efdfcf;--gold:#195c55;--white:#0b302e;--muted:#49665e;--line:#c9d2c7;--on-accent:#fffaf4}
+:root[data-theme="dark"]{color-scheme:dark}
+.collection{--black:inherit;--surface:inherit;--raised:inherit;--gold:inherit;--white:inherit;--muted:inherit;--line:inherit;color:var(--white);background:var(--surface)}
+.site-header,.card,.viewer-visual{background:var(--black);color:var(--white)}
+.card,.header-link,.filters button,.material-list li,.viewer-controls button,dialog{border-color:var(--line)}
+.card:hover,.card-action,.material-badge,.card-description,#empty-state p{color:var(--muted)}
+.card-title{color:var(--white)}
+.search-box{background:var(--surface);border-color:var(--line);color:var(--muted)}
+.search-box input{color:var(--white);color-scheme:inherit}.search-box input::placeholder{color:var(--muted)}
+.filters button[aria-pressed=true],.filters button[aria-pressed=true]:hover,.explore,.explore:hover,#reset-search{background:var(--gold);color:var(--on-accent);border-color:var(--gold)}
+.filters button:hover{background:var(--raised);color:var(--white)}
+.contact-section,.contact-card,.contact-card.whatsapp,.contact-card.facebook,.contact-dock{background:var(--surface);border-color:var(--line);color:var(--white)}
+.contact-card strong{color:var(--muted)}
+.contact-card:hover,.contact-dock a:hover{background:var(--raised);color:var(--white)}
+.contact-dock .dock-whatsapp,.model-whatsapp,.model-whatsapp:hover{background:var(--gold);color:var(--on-accent)}
+.hero-photo figcaption,.photo-link{color:#fff4e9}.hero-photo{border-color:var(--line);outline-color:var(--line)}
+.material-overview article:nth-child(n){border-top-color:var(--gold)}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;min-height:44px;border:1px solid var(--line);border-radius:24px;background:var(--surface);color:var(--white);font-size:13px;white-space:nowrap}
+.theme-toggle:hover{background:var(--raised);color:var(--gold)}
+.theme-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7}
+.site-header{flex-wrap:wrap}
+[data-brand="excellence"] .logo{height:115px;width:180px;background:#0b302e;border-radius:12px;padding:8px}
+[data-theme="light"][data-brand="golden"] .logo{background:#091713;padding:6px;border-radius:8px}
+.tier-price{grid-column:2}
+@media(max-width:480px){.site-header{gap:12px}.site-header nav{order:3}.theme-toggle{font-size:12px;padding:10px 12px}.material-list li{gap:8px;font-size:12px}.material-list .available{font-size:12px}}
+</style><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><style>
+.brand-actions{display:flex;align-items:center;gap:16px;flex-shrink:0}
+.install-app{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:10px 14px;border:1px solid var(--gold);border-radius:24px;background:var(--gold);color:var(--on-accent);font-size:12px;font-weight:700}
+.install-app svg{width:20px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;flex-shrink:0}
+.install-app:hover{color:var(--on-accent);filter:brightness(1.08)}
+.offline-status{display:block;max-width:1440px;margin:0 auto;padding:6px 5%;font-size:11px;color:var(--muted);min-height:32px}
+.install-help{max-width:440px;padding:24px;line-height:2}.install-help h2{font-size:24px}.install-help p{margin:16px 0}.install-help button{padding:10px 24px;background:var(--gold);color:var(--on-accent);border:0;border-radius:22px;min-height:44px}
+.site-header{gap:16px}.site-header>nav{flex-wrap:wrap;justify-content:center}
+@media(max-width:1100px){.site-header{display:grid;grid-template-columns:1fr auto}.brand-actions{grid-column:1;grid-row:1}.site-header>.theme-toggle{grid-column:2;grid-row:1}.site-header>nav{grid-column:1/-1;grid-row:2;width:100%;gap:24px}.site-header>.header-link{display:none}}
+@media(max-width:600px){.site-header{padding:12px 4%;gap:10px}.brand-actions{gap:8px;min-width:0}.logo{width:125px;height:44px}.install-app{padding:9px 10px;font-size:11px;max-width:145px}.theme-toggle{padding:10px;font-size:11px;gap:5px}.theme-toggle span{max-width:48px;line-height:1.6}.theme-toggle svg{width:18px}[data-brand="excellence"] .logo{width:94px;height:78px;padding:3px}.site-header>nav{gap:24px}.site-header>nav a{padding:6px 0;min-height:44px}.offline-status{font-size:10px;padding-inline:4%}}
+@media(max-width:360px){.brand-actions{gap:5px}.logo{width:105px}.install-app{max-width:120px;padding:8px;font-size:10px}.theme-toggle{padding:8px}.site-header{column-gap:5px}}
+</style></head>
+<body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a1 1 0 0 1 1 .9l.5 3a1 1 0 0 1-.3 1L7.8 9.4a16 16 0 0 0 6.8 6.8l1.5-1.5a1 1 0 0 1 1-.3l3 .5a1 1 0 0 1 .9 1z"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.9-5.5a9 9 0 0 1-.9-4A8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5Z"/><path d="M8 10h9M8 14h6"/></symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M14 22V12h3l.5-4H14V6c0-1 .5-2 2-2h2V1h-3c-3 0-5 2-5 5v2H7v4h3v10"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+  </defs></svg>
+  <a class="skip" href="#collection">انتقل إلى الكتالوج</a>
+  <header class="site-header">
+    <div class="brand-actions"><a class="logo" href="#home" aria-label="Golden Carpet — الرئيسية"><img src="assets/bf4f599404a1fce7.png" alt="Golden Carpet" width="1540" height="1540"></a><button class="install-app" type="button"><svg viewBox="0 0 24 28" aria-hidden="true"><rect x="5" y="2" width="14" height="24" rx="3"/><path d="M10 5h4m-4 18h4M12 9v9m-3-3 3 3 3-3"/></svg><span>ثبّته كتطبيق</span></button></div>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#collection">المجموعة</a>
+      <a href="#materials">الخامات</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="header-link" href="tel:+213776844501"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg><span dir="ltr">0776 84 45 01</span></a>
+  <button class="theme-toggle" type="button" aria-pressed="true" aria-label="تفعيل المظهر الفاتح"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>المظهر الفاتح</span></button></header><p class="offline-status" role="status" aria-live="polite"></p>
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="intro"><span aria-hidden="true">✧</span> زربية المساجد من جولدن كاربت</span>
+        <h1 id="hero-title">جمال التفاصيل.<br>سكينة المكان.</h1>
+        <p>ألوان تمنح المكان هويته، وزخارف تنسجم مع روح العمارة الإسلامية. اكتشف المجموعة بتفاصيلها.</p>
+        <a class="explore" href="#collection">تصفّح المجموعة <span aria-hidden="true">↓</span></a>
+        <div class="hero-note"><span class="material-icon" aria-hidden="true">▱</span><span>كل موديل، بثلاث خامات.<small>اقتصادية · ممتازة · فاخرة</small></span></div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/226cf74341d08cfd.jpg" alt="زربية حمراء بزخارف ذهبية تمتد بين أعمدة المسجد" width="960" height="1280" fetchpriority="high">
+        <figcaption><span>من المجموعة</span><strong>الأحمر والزخارف الذهبية</strong></figcaption>
+        <a class="photo-link" href="#collection" aria-label="اكتشف مجموعة الزربية">↙</a>
+      </figure>
+      <div class="hero-palette" role="group" aria-label="معاينة ألوان المجموعة"><span>اكتشف الألوان</span><button data-hero="0" aria-pressed="true" aria-label="معاينة الأحمر"><i class="swatch red"></i></button><button data-hero="1" aria-pressed="false" aria-label="معاينة الأخضر"><i class="swatch green"></i></button><button data-hero="2" aria-pressed="false" aria-label="معاينة الفيروزي"><i class="swatch teal"></i></button></div>
+    </section>
+    <section class="collection" id="collection" aria-labelledby="collection-title">
+      <div class="section-heading"><div><h2 id="collection-title">ألوان وتفاصيل تستحق التأمّل.</h2><p>اختر اللون، ثم افتح الموديل لاكتشاف صورته وخاماته.</p></div><span id="count" role="status" aria-live="polite"></span></div>
+      <label class="search-box" for="catalogue-search"><svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg><span class="sr-only">ابحث عن لون أو موديل أو مرجع</span><input id="catalogue-search" type="search" placeholder="ابحث عن لون، موديل أو مرجع…" autocomplete="off"></label>
+      <div class="filters" role="group" aria-label="تصفية الموديلات حسب اللون">
+        <button type="button" data-filter="all" aria-pressed="true">كل المجموعة</button>
+        <button type="button" data-filter="red" aria-pressed="false"><i class="swatch red" aria-hidden="true"></i>أحمر وعنابي</button>
+        <button type="button" data-filter="green" aria-pressed="false"><i class="swatch green" aria-hidden="true"></i>أخضر زمردي</button>
+        <button type="button" data-filter="teal" aria-pressed="false"><i class="swatch teal" aria-hidden="true"></i>فيروزي وأزرق</button>
+        <button type="button" data-filter="grey" aria-pressed="false"><i class="swatch grey" aria-hidden="true"></i>تفاصيل الخامات</button>
+      </div>
+      <div class="gallery" id="gallery"></div><div id="empty-state" hidden><h3>لم نجد صوراً بهذا البحث</h3><p>جرّب لوناً آخر أو اعرض المجموعة كاملة.</p><button id="reset-search" type="button">عرض كل المجموعة</button></div>
+      <noscript><p>يرجى تفعيل JavaScript لتصفّح الموديلات والخامات.</p></noscript>
+    </section>
+    <section class="materials-section" id="materials" aria-labelledby="materials-title">
+      <div class="section-heading"><div><span class="intro">اختلاف الخامة، جمال واحد</span><h2 id="materials-title">الموديل الذي يعجبك، بثلاث خامات.</h2><p>تتوفر جميع الموديلات بالخيارات الثلاثة التالية.</p></div></div>
+      <div class="material-overview">
+        <article><span class="material-number">01</span><h3>الخامة الاقتصادية</h3><p>الخيار الأول ضمن خامات المجموعة.</p><strong class="tier-price" dir="ltr">2500 <small>DZD</small></strong></article>
+        <article><span class="material-number">02</span><h3>الخامة الممتازة</h3><p>الخيار الثاني لنفس الألوان والموديلات.</p><strong class="tier-price" dir="ltr">3000 <small>DZD</small></strong></article>
+        <article><span class="material-number">03</span><h3>الخامة الفاخرة</h3><p>الخيار الثالث ضمن خامات المجموعة.</p><strong class="tier-price" dir="ltr">4200 <small>DZD</small></strong></article>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div><span class="intro">عن الكتالوج</span><h2>لكل مكان،<br>تفاصيل تمنحه هويته.</h2></div>
+      <div><p>تجمع هذه المجموعة بين درجات الأحمر والعنابي والأخضر والفيروزي، مع زخارف هندسية تحدّد صفوف الصلاة وتنسجم مع عمارة المساجد.</p><p>معرض للتعرّف على الموديلات وتناسقها داخل المكان. افتح أي صورة لاستعراض تفاصيلها وخيارات الخامات المتوفرة.</p><small>قد تختلف درجات الألوان حسب الإضاءة وإعدادات الشاشة.</small></div>
+    </section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div><span class="intro">جولدن كاربت، أقرب إليك</span><h2 id="contact-title">أعجبك موديل؟ لنتحدث عنه.</h2><p>نجيب عن أسئلتك حول الألوان والموديلات والخامات المتوفرة.</p></div>
+      <div class="contact-links">
+        <a class="contact-card phone" href="tel:+213776844501"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg><span>اتصل بنا<strong dir="ltr">+213 776 84 45 01</strong></span><span aria-hidden="true">↗</span></a>
+        <a class="contact-card whatsapp" href="https://wa.me/213776844501" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-chat"/></svg><span>راسلنا على واتساب<strong>استفسر عن الموديلات والخامات</strong></span><span aria-hidden="true">↗</span></a>
+        <a class="contact-card facebook" href="https://web.facebook.com/profile.php?id=61584794547087" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-facebook"/></svg><span>تابعنا على فيسبوك<strong>اكتشف صور المجموعة</strong></span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <nav class="contact-dock" aria-label="التواصل السريع"><a href="tel:+213776844501"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg>اتصال</a><a class="dock-whatsapp" href="https://wa.me/213776844501" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-chat"/></svg>واتساب</a><a href="https://web.facebook.com/profile.php?id=61584794547087" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-facebook"/></svg>فيسبوك</a></nav>
+  <footer><span dir="ltr">GOLDEN <span class="gold">CARPET</span></span><span>كتالوج زربية المساجد</span><a href="#home">العودة للأعلى ↑</a></footer>
+  <dialog id="viewer" aria-labelledby="photo-title" aria-describedby="photo-description">
+    <div class="viewer-toolbar"><span>تفاصيل الموديل</span><button class="close" type="button" aria-label="إغلاق التفاصيل" autofocus>×</button></div>
+    <div class="viewer-layout">
+      <div class="viewer-visual">
+        <div class="viewer-image"><img id="photo" alt=""></div><a id="photo-original" class="original-link" target="_blank" rel="noopener">فتح الصورة بالحجم الكامل ⤢</a>
+        <div class="viewer-controls"><button type="button" id="previous" aria-label="الموديل السابق">→</button><span id="position" dir="ltr" aria-live="polite"></span><button type="button" id="next" aria-label="الموديل التالي">←</button></div>
+      </div>
+      <div class="viewer-details">
+        <div class="detail-meta"><span id="photo-color"></span><span id="photo-reference" dir="ltr"></span></div>
+        <h2 id="photo-title"></h2><p id="photo-description"></p>
+        <section class="modal-materials" aria-labelledby="availability-title">
+          <h3 id="availability-title"><span aria-hidden="true">✓</span> متوفر بـ 3 خامات</h3>
+          <p class="materials-intro">هذا الموديل متوفر بالخامات التالية:</p>
+          <ul class="material-list">
+            <li><span class="material-number">01</span><span>الخامة الاقتصادية</span><strong class="available" dir="ltr">2500 DZD</strong></li>
+            <li><span class="material-number">02</span><span>الخامة الممتازة</span><strong class="available" dir="ltr">3000 DZD</strong></li>
+            <li><span class="material-number">03</span><span>الخامة الفاخرة</span><strong class="available" dir="ltr">4200 DZD</strong></li>
+          </ul>
+        </section>
+        <a id="model-whatsapp" class="model-whatsapp" href="https://wa.me/213776844501" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-chat"/></svg>استفسر عن هذا الموديل</a>
+        <p class="color-note">قد تختلف درجات الألوان حسب الإضاءة وإعدادات الشاشة.</p>
+      </div>
+    </div>
+  </dialog>
+<script>const carpets = [
+['assets/226cf74341d08cfd.jpg','red','الأحمر بزخارف ذهبية','نقوش هندسية ذهبية تمتد بين صفوف الصلاة.'],
+['assets/90249ec771f81eb0.jpg','teal','الفيروزي المزخرف','درجات فيروزية مع إطار زخرفي فاتح.'],
+['assets/10f7431bef3ac765.jpg','green','الأخضر بدرجتين','تناوب الأخضر الفاتح والداكن مع نقوش هندسية.'],
+['assets/d56d9476f0ca19c4.jpg','red','العنابي بخطوط رفيعة','صفوف عنابية تفصلها خطوط زخرفية فاتحة.'],
+['assets/6aabaa3798e33e80.jpg','green','الزمردي بإطار هندسي','تفاصيل النقوش الفاتحة على أرضية خضراء.'],
+['assets/96c755ddeae3cbf7.jpg','teal','الفيروزي بنقشة النجوم','زخارف نجمية تحيط بالصفوف الفيروزية.'],
+['assets/01d1a1437964a513.jpg','red','العنابي بإطار ذهبي','منظر واسع للصفوف والزخارف الذهبية.'],
+['assets/35dd762e833a8dc9.jpg','green','تفاصيل المجموعة الخضراء','نظرة أقرب إلى الإطار الهندسي وتدرّج اللون.'],
+['assets/2da3eb2be3f346cd.jpg','teal','الفيروزي داخل المكان','امتداد الصفوف بين أعمدة المسجد.'],
+['assets/394c35e8b7052169.jpg','red','امتداد الصفوف العنابية','خطوط متوازية وزخارف دقيقة بألوان فاتحة.'],
+['assets/072db0bd943af39b.jpg','red','تفاصيل النقوش الذهبية','نظرة قريبة إلى الزخارف النجمية على اللون العنابي.'],
+["assets/45c83a6c8d263761.jpg", "teal", "الفيروزي بخطوط هادئة", "صفوف بسيطة بلون فيروزي داخل قاعة الصلاة."],
+["assets/1c7f4a3aef963f2f.jpg", "teal", "الفيروزي بين الأعمدة", "تناسق الزربية الفيروزية مع أعمدة القاعة."],
+["assets/e504b1592080f989.jpg", "teal", "الفيروزي عند المدخل", "منظر للصفوف الفيروزية باتجاه مدخل القاعة."],
+["assets/339664ed06e04276.jpg", "teal", "الأزرق على بسطة الدرج", "زخارف نجمية تمتد من البسطة إلى الدرج."],
+["assets/1c203484cfb3180e.jpg", "teal", "رول الزربية الفيروزية", "نظرة قريبة إلى اللون والنقشة داخل المعرض."],
+["assets/f011e3414cc49264.jpg", "teal", "الدرج الأزرق من الأعلى", "امتداد الإطار الزخرفي على درجات السلم."],
+["assets/cbf023300f055b60.jpg", "teal", "الدرج الأزرق من الأمام", "الزربية الزرقاء بإطار نجمي فاتح."],
+["assets/4102fce525a537e3.jpg", "teal", "صفوف الفيروزي المزخرف", "زخارف فاتحة تبرز امتداد صفوف الصلاة."],
+["assets/ad5f0dc5464553aa.jpg", "teal", "قاعة الفيروزي الواسعة", "مشهد كامل للصفوف والأعمدة داخل المسجد."],
+["assets/063eebbd0e742236.jpg", "teal", "الفيروزي من زاوية أخرى", "تدرجات اللون وتفاصيل الإطار بين الأعمدة."],
+["assets/ad4c9d541c31348c.jpg", "grey", "تفاصيل طبقة الخامة", "صورة قريبة لبنية طبقة الخامة."],
+["assets/2b222c40903db846.jpg", "grey", "رول الخامة الرمادية", "عرض للخامة الرمادية في شكل رول."],
+["assets/30f528ec60de4893.jpg", "green", "الأخضر بإطار متصل", "زربية خضراء بخط زخرفي متصل بلون فاتح."],
+["assets/468d86e0ec5c114a.jpg", "green", "رول الزمردي المزخرف", "نقشة نجمية فاتحة على اللون الأخضر."],
+["assets/7e168ea2343c506e.jpg", "green", "الزمردي بين الأعمدة البيضاء", "أخضر مشبع مع زخارف هندسية فاتحة."],
+["assets/902af8f6c4ecd5ec.jpg", "green", "صفوف الزمردي بإطار أبيض", "تناغم الصفوف الخضراء والزخارف البيضاء."],
+["assets/aa6bfa39bc7da248.jpg", "green", "الممر الزمردي بدرجتين", "تدرّج الأخضر بين الممر وصفوف الصلاة."],
+["assets/bbaa3e255bf91f8c.jpg", "green", "المجموعة الخضراء داخل المسجد", "منظر واسع للألوان الخضراء المتناسقة."],
+["assets/fc41c66dde0961f2.jpg", "red", "العنابي في قاعة الأقواس", "منظر بانورامي للصفوف العنابية داخل القاعة."]
+].map(([image,color,title,description],index)=>({image,color,title,description,reference:`GC-${String(index+1).padStart(2,'0')}`}));
+
+const gallery = document.querySelector('#gallery');
+const viewer = document.querySelector('#viewer');
+const colorNames = { red: 'أحمر وعنابي', green: 'أخضر زمردي', teal: 'فيروزي', grey: 'تفاصيل الخامات' };
+let visible = carpets;
+let current = 0;
+let opener = null;
+let activeFilter = 'all';
+const search = document.querySelector('#catalogue-search');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const normalize = text => text.normalize('NFKD').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[أإآ]/g, 'ا').toLowerCase();
+
+function render(filter = activeFilter) {
+  activeFilter = filter;
+  const query = normalize(search.value.trim());
+  visible = carpets.filter(item => (filter === 'all' || item.color === filter) && normalize(item.title + ' ' + item.description + ' ' + item.reference + ' ' + colorNames[item.color]).includes(query));
+  document.querySelector('#empty-state').hidden = visible.length !== 0;
+  gallery.replaceChildren();
+  document.querySelector('#count').textContent = `${visible.length} صورة في المجموعة`;
+  visible.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'card';
+    button.dataset.color = item.color;
+    button.setAttribute('aria-label', `${item.title} — عرض التفاصيل والخامات الثلاث`);
+    button.setAttribute('aria-haspopup', 'dialog');
+    button.innerHTML = `
+      <span class="card-image">
+        <img src="${item.image}" alt="${item.title}" loading="lazy" decoding="async" width="600" height="450">
+        <span class="view-label" aria-hidden="true">⤢</span>
+      </span>
+      <span class="card-content">
+        <span class="card-meta"><span class="card-title">${item.title}</span><span class="reference" dir="ltr">${item.reference}</span></span>
+        <span class="card-description">${item.description}</span>
+        <span class="card-prices"><span>اقتصادية <b dir="ltr">2500 DZD</b></span><span>ممتازة <b dir="ltr">3000 DZD</b></span><span>فاخرة <b dir="ltr">4200 DZD</b></span></span><span class="card-footer"><span class="material-badge">${item.color === 'grey' ? 'تفاصيل الخامة' : 'متوفر بـ 3 خامات'}</span><span class="card-action">اكتشف التفاصيل <span aria-hidden="true">↖</span></span></span>
+      </span>`;
+    button.addEventListener('click', () => {
+      current = index;
+      opener = button;
+      showPhoto();
+      viewer.showModal();
+      viewer.scrollTop = 0;
+    });
+    gallery.append(button);
+  });
+  if (!reducedMotion.matches) gallery.animate([{opacity: .3, transform: 'translateY(8px)'}, {opacity: 1, transform: 'translateY(0)'}], {duration: 260, easing: 'ease-out'});
+}
+
+function showPhoto() {
+  const item = visible[current];
+  document.querySelector('#photo').src = item.image;
+  document.querySelector('#photo').alt = item.title;
+  document.querySelector('#photo-title').textContent = item.title;
+  document.querySelector('#photo-description').textContent = item.description;
+  document.querySelector('#photo-color').textContent = colorNames[item.color];
+  document.querySelector('#photo-reference').textContent = item.reference;
+  document.querySelector('#model-whatsapp').href = 'https://wa.me/213776844501?text=' + encodeURIComponent('السلام عليكم، أود الاستفسار عن ' + item.title + ' (' + item.reference + ') والخامات المتوفرة.');
+  document.querySelector('#photo-original').href = item.image;
+  document.querySelector('#availability-title').innerHTML = item.color === 'grey' ? 'خامات المجموعة الثلاث' : '<span aria-hidden="true">✓</span> متوفر بـ 3 خامات';
+  document.querySelector('.materials-intro').textContent = item.color === 'grey' ? 'للاستفسار عن هذه الخامة، تواصل معنا.' : 'هذا الموديل متوفر بالخامات التالية:';
+  if (!reducedMotion.matches) document.querySelector('.viewer-details').animate([{opacity: .4}, {opacity: 1}], {duration: 200});
+  document.querySelector('#position').textContent = `${current + 1} / ${visible.length}`;
+}
+
+function step(direction) {
+  current = (current + direction + visible.length) % visible.length;
+  showPhoto();
+}
+
+document.querySelectorAll('[data-filter]').forEach(button => {
+  button.addEventListener('click', () => {
+    document.querySelectorAll('[data-filter]').forEach(other => {
+      other.setAttribute('aria-pressed', String(other === button));
+    });
+    render(button.dataset.filter);
+  });
+});
+
+document.querySelector('.close').addEventListener('click', () => viewer.close());
+viewer.addEventListener('close', () => opener?.focus({ preventScroll: true }));
+viewer.addEventListener('click', event => {
+  if (event.target !== viewer) return;
+  const rect = viewer.getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) viewer.close();
+});
+document.querySelector('#previous').addEventListener('click', () => step(-1));
+document.querySelector('#next').addEventListener('click', () => step(1));
+viewer.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft') { event.preventDefault(); step(1); }
+  if (event.key === 'ArrowRight') { event.preventDefault(); step(-1); }
+});
+render();
+
+search.addEventListener('input', () => render());
+document.querySelector('#reset-search').addEventListener('click', () => {
+  search.value = '';
+  document.querySelector('[data-filter="all"]').click();
+  search.focus();
+});
+// Horizontal swipes change the photo without interfering with vertical scrolling.
+let touchStart = null;
+const photoArea = document.querySelector('.viewer-image');
+photoArea.addEventListener('touchstart', event => {
+  if (event.touches.length !== 1) { touchStart = null; return; }
+  touchStart = {x: event.touches[0].clientX, y: event.touches[0].clientY};
+}, {passive: true});
+photoArea.addEventListener('touchend', event => {
+  if (!touchStart || !event.changedTouches.length) return;
+  const dx = event.changedTouches[0].clientX - touchStart.x;
+  const dy = event.changedTouches[0].clientY - touchStart.y;
+  if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5) step(dx < 0 ? 1 : -1);
+  touchStart = null;
+}, {passive: true});
+const heroChoices = [
+  ['assets/226cf74341d08cfd.jpg', 'الأحمر والزخارف الذهبية'],
+  ['assets/bbaa3e255bf91f8c.jpg', 'الأخضر الزمردي بدرجتين'],
+  ['assets/ad5f0dc5464553aa.jpg', 'الفيروزي والزخارف النجمية']
+];
+document.querySelectorAll('[data-hero]').forEach(button => button.addEventListener('click', () => {
+  const [src, caption] = heroChoices[Number(button.dataset.hero)];
+  const photo = document.querySelector('.hero-photo > img');
+  photo.src = src; photo.alt = caption;
+  document.querySelector('.hero-photo figcaption strong').textContent = caption;
+  document.querySelectorAll('[data-hero]').forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+  if (!reducedMotion.matches) photo.animate([{opacity: .35, transform: 'scale(1.025)'}, {opacity: 1, transform: 'scale(1)'}], {duration: 420});
+}));
+</script><script>
+(()=>{
+ const root=document.documentElement,button=document.querySelector('.theme-toggle');
+ function update(){const dark=root.dataset.theme==='dark';button.setAttribute('aria-pressed',String(dark));button.setAttribute('aria-label',dark?'تفعيل المظهر الفاتح':'تفعيل المظهر الداكن');button.querySelector('span').textContent=dark?'المظهر الفاتح':'المظهر الداكن';document.querySelector('meta[name="theme-color"]').content=getComputedStyle(root).getPropertyValue('--black').trim();}
+ button.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(root.dataset.brand+'-theme',root.dataset.theme)}catch{}update();});update();
+})();
+</script><dialog id="install-help" class="install-help" aria-labelledby="install-title"><h2 id="install-title">تثبيت التطبيق</h2><p></p><button type="button">حسناً</button></dialog><script>
+(()=>{
+ const button=document.querySelector('.install-app'),help=document.querySelector('#install-help'),status=document.querySelector('.offline-status');
+ let pending=null,ready=false;
+ const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ const syncInstall=()=>{button.hidden=standalone();};syncInstall();
+ addEventListener('beforeinstallprompt',event=>{event.preventDefault();pending=event;syncInstall();});
+ addEventListener('appinstalled',()=>{pending=null;button.hidden=true;});
+ button.addEventListener('click',async()=>{
+  if(pending){const prompt=pending;pending=null;try{await prompt.prompt();await prompt.userChoice;}catch{help.showModal();}}
+  else{const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);help.querySelector('p').textContent=ios?'على iPhone أو iPad: افتح الموقع في Safari، اضغط على مشاركة، ثم اختر «إضافة إلى الشاشة الرئيسية».':'افتح قائمة المتصفح واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية». إذا لم يظهر الخيار، افتح الموقع في Chrome أو Edge وانتظر اكتمال التحميل.';help.showModal();}
+ });
+ help.querySelector('button').addEventListener('click',()=>help.close());
+ const showStatus=()=>{status.textContent=ready?(navigator.onLine?'جاهز بدون إنترنت — تم حفظ الكتالوج وجميع الصور':'أنت بدون إنترنت — الكتالوج والصور متاحة. التواصل يحتاج إلى اتصال.'):(navigator.onLine?'جارٍ حفظ الكتالوج والصور للاستخدام بدون إنترنت…':'اتصل بالإنترنت مرة واحدة لحفظ الكتالوج والصور.');};
+ addEventListener('online',showStatus);addEventListener('offline',showStatus);
+ if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
+  showStatus();
+  navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{ready=true;showStatus();}).catch(()=>{status.textContent='تعذر حفظ النسخة دون إنترنت. أعد تحميل الصفحة عند توفر اتصال.';});
+ }else status.textContent='للتثبيت والحفظ دون إنترنت، افتح رابط الموقع في المتصفح.';
+})();
+</script></body>
+</html>
