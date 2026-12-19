@@ -31,6 +31,17 @@ try:
   for width in [320,390,768,1440]:
    page.set_viewport_size({'width':width,'height':900});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),width
    a=page.locator('.logo').bounding_box();b=page.locator('.install-app').bounding_box();assert abs((a['y']+a['height']/2)-(b['y']+b['height']/2))<5
+  assert page.locator('footer').count()==0
+  page.evaluate("""()=>{const badge=document.createElement('div');badge.id='hosting-badge-test';badge.textContent='Powered by Netlify';badge.style.cssText='position:fixed;bottom:16px;right:16px;width:180px;height:40px;z-index:9999;background:#132b32;color:white;border-radius:24px';document.body.append(badge)}""")
+  for width in [320,390,768,1440]:
+   page.set_viewport_size({'width':width,'height':844})
+   page.evaluate('window.scrollTo(0,document.body.scrollHeight)')
+   dock=page.locator('.contact-dock').bounding_box();badge=page.locator('#hosting-badge-test').bounding_box()
+   assert dock['y']+dock['height']+12<=badge['y'],(width,dock,badge)
+   for link in page.locator('.contact-dock a').all():
+    assert link.is_visible()
+    assert link.evaluate('(a)=>{const r=a.getBoundingClientRect();return a.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))}')
+  page.locator('#hosting-badge-test').evaluate('(e)=>e.remove()')
   for link in page.locator('a[href^="tel:"]').all():assert link.get_attribute('href')==info['phone_url']
   for link in page.locator('a[href*="facebook.com"]').all():assert link.get_attribute('href')==info['facebook_url']
   for link in page.locator('a[href^="https://wa.me/"]').all():assert info['whatsapp_number'] in link.get_attribute('href')
